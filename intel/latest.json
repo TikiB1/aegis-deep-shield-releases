@@ -1,8 +1,8 @@
 {
   "channel": "stable",
-  "version": 202612140018,
-  "package": "intel-202612140018.zip",
-  "sha256": "edb86984eea5930e4b75f9cc5215bcc08fbd4b9ddf1486f86ab7941f40b6ed5c",
-  "size": 5292913,
+  "version": 202612182005,
+  "package": "intel-202612182005.zip",
+  "sha256": "ffe45bd2398555280ebc588a2a4434bbada75a82f04dd3499b70e436837ccfcb",
+  "size": 5298079,
   "critical": false
 }
